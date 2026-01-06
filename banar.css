@@ -1,0 +1,20 @@
+.containar{
+    display: flex;
+    background-color: antiquewhite;
+    font-size: 2em;
+     align-items: center;
+     gap: 50px;
+     border-radius: 5%;
+}
+.containar img{
+    width: 50%;
+    border-radius: 20px;
+    
+}
+body{
+    max-width: 1240px;
+    background-color: rgb(26, 188, 188);
+    margin: 0px auto;
+    padding: 10px;
+    
+}
